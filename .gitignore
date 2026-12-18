@@ -1,0 +1,14 @@
+Omarchy-Offline-Full/pkgs/
+work/
+*.pkg.tar.*
+*.sig
+*.tar
+*.tar.gz
+*.dmg
+*.icns
+*.png
+*.log
+*.db
+.DS_Store
+wifi-mac*.txt
+SHA256SUMS.txt
