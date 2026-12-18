@@ -845,7 +845,6 @@ sudo systemctl set-default graphical.target
 sudo systemctl daemon-reload 2>/dev/null || true
 sudo systemd-sysusers 2>/dev/null || true
 sudo udevadm control --reload 2>/dev/null || true
-sudo systemctl enable aurora-wifi-mac.service >/dev/null 2>&1 || true
 
 for svc in \
   cups.socket \
