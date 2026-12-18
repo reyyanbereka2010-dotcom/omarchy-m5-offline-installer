@@ -1,5 +1,8 @@
 # Omarchy M5 Offline Installer
 
+> [!NOTE]
+> **AI-Generated Notice:** The scripts, tooling, and documentation in this repository were AI-generated. Review every script (especially `diskutil`, `sudo`, and bootloader/partition steps) before running it, and keep backups of your system and data.
+
 100% offline **Omarchy 4.6.1** installer, transfer-partition scripts, Wi-Fi MAC helper, and diagnostic log collector for **MacBook Pro M5 (J704)** running **Aurora Arch Linux ARM**.
 
 The installer builds a strict `vercmp` + soname-verified offline package bundle on macOS, packs it onto a temporary FAT32 transfer partition (`OMARCHYOFF`), and deploys official Omarchy 4.6.1 without touching `linux-aurora`, `mesa-aurora`, `vulkan-aurora`, or Aurora's bootloader/firmware partitions.
